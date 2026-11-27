@@ -27,6 +27,14 @@ Bulk edit WooCommerce regular prices, sale prices, and stock levels in one table
 | WP-Cron Scheduled Campaign Start & Auto-Revert | — | ✅ |
 | Psychological Price Rounding (`.99` / `.95` / `.90`) | — | ✅ |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Bulk Price Editor WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Upload `forgehub-bulk-price-editor` to `/wp-content/plugins/`.
