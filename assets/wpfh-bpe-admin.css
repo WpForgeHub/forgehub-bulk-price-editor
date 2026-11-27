@@ -1,0 +1,213 @@
+/* ForgeHub Bulk Price Editor — WCAG 2.1 AA Admin Styles */
+.wpfh-bpe-wrap {
+	max-width: 1220px;
+	margin-top: 16px;
+}
+
+.wpfh-bpe-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 18px;
+}
+
+.wpfh-bpe-header h1 {
+	margin: 0 0 4px;
+	font-size: 23px;
+	font-weight: 700;
+	color: #0f172a;
+}
+
+.wpfh-bpe-subtitle {
+	margin: 0;
+	color: #334155;
+	font-size: 13.5px;
+}
+
+.wpfh-bpe-badge {
+	display: inline-block;
+	padding: 5px 12px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.wpfh-bpe-badge-free {
+	background: #e0f2fe;
+	color: #075985;
+	border: 1px solid #bae6fd;
+}
+
+.wpfh-bpe-badge-pro {
+	background: #ffedd5;
+	color: #9a3412;
+	border: 1px solid #fed7aa;
+}
+
+.wpfh-bpe-card {
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	padding: 18px 20px;
+	margin-bottom: 18px;
+	box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.wpfh-bpe-card h2 {
+	margin: 0 0 14px;
+	font-size: 15.5px;
+	font-weight: 700;
+	color: #0f172a;
+}
+
+.wpfh-bpe-pro-card {
+	border-left: 4px solid #ea580c;
+}
+
+.wpfh-bpe-preview-card {
+	border-left: 4px solid #0284c7;
+	background: #f8fafc;
+}
+
+.wpfh-bpe-card-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 10px;
+}
+
+.wpfh-bpe-card-head h2 {
+	margin: 0;
+}
+
+.wpfh-bpe-grid {
+	display: grid;
+	gap: 14px;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	align-items: end;
+}
+
+.wpfh-bpe-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.wpfh-bpe-field label {
+	font-weight: 600;
+	font-size: 13px;
+	color: #1e293b;
+}
+
+.wpfh-bpe-field select,
+.wpfh-bpe-field input[type="text"],
+.wpfh-bpe-field input[type="number"],
+.wpfh-bpe-field input[type="datetime-local"] {
+	width: 100%;
+	max-width: 100%;
+	min-height: 34px;
+	border: 1px solid #94a3b8;
+	border-radius: 5px;
+	color: #0f172a;
+	background: #ffffff;
+}
+
+.wpfh-bpe-checkbox-field {
+	justify-content: flex-end;
+	padding-bottom: 6px;
+}
+
+.wpfh-bpe-checkbox-field label {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.wpfh-bpe-action-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	margin-top: 16px;
+	padding-top: 14px;
+	border-top: 1px solid #e2e8f0;
+}
+
+.wpfh-bpe-meta {
+	font-size: 13px;
+	color: #334155;
+	margin: 0 0 8px;
+}
+
+.wpfh-bpe-table-wrap {
+	overflow-x: auto;
+}
+
+.wpfh-bpe-table th,
+.wpfh-bpe-table td {
+	vertical-align: middle;
+	color: #0f172a;
+}
+
+.wpfh-bpe-row-variation td:nth-child(3) {
+	padding-left: 24px;
+	color: #334155;
+}
+
+.wpfh-bpe-diff-old {
+	color: #64748b;
+	text-decoration: line-through;
+	margin-right: 4px;
+}
+
+.wpfh-bpe-diff-new {
+	color: #065f46;
+	font-weight: 700;
+}
+
+.wpfh-bpe-feedback {
+	padding: 12px 16px;
+	border-radius: 6px;
+	margin-bottom: 16px;
+	font-weight: 600;
+	font-size: 13.5px;
+}
+
+.wpfh-bpe-feedback.is-success {
+	background: #dcfce7;
+	color: #14532d;
+	border: 1px solid #86efac;
+}
+
+.wpfh-bpe-feedback.is-error {
+	background: #fee2e2;
+	color: #7f1d1d;
+	border: 1px solid #fca5a5;
+}
+
+.wpfh-bpe-feedback.is-info {
+	background: #e0f2fe;
+	color: #0c4a6e;
+	border: 1px solid #7dd3fc;
+}
+
+.wpfh-bpe-pagination {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-top: 12px;
+}
+
+.wpfh-bpe-calm-footer {
+	margin-top: 14px;
+	color: #334155;
+	font-size: 13px;
+}
+
+.wpfh-bpe-calm-footer a {
+	color: #0369a1;
+	font-weight: 600;
+}
